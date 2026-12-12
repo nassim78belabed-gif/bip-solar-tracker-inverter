@@ -2,6 +2,8 @@
 
 School project from the **BIP 2026 "Optimized Renewable Energy Harvesting"** week (Blended Intensive Programme), done at IUT de Vélizy (BUT GEII) with students from **HEH (Belgium)** and **Università degli Studi di Firenze (Italy)**. Group 6, 5 students, 5 days, run with Scrum.
 
+**Project film (2 min 29):** [watch on YouTube](https://youtu.be/KfVoLzdZzy4)
+
 <p align="center">
   <img src="images/tracking_demo.gif" alt="Braccio arm following a light" width="280">
   &nbsp;&nbsp;
